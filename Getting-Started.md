@@ -29,6 +29,6 @@ To become stronger and stronger in Aerial Hell, it won't be enough to mine. You 
 
 Refer to the [Dungeons Overview page](https://github.com/nicochart/AerialHell/wiki/Dungeons) for more information.
 
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/mud_dungeon_exterior.png?raw=true" width="300">
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/lunar_temple_exterior.png?raw=true" width="300">
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/golden_nether_prison_exterior.png?raw=true" width="300">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/structures/dungeons/mud_dungeon_exterior.png?raw=true" width="250">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/structures/dungeons/lunar_temple_exterior.png?raw=true" width="250">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/structures/dungeons/golden_nether_prison_exterior.png?raw=true" width="250">
