@@ -1,3 +1,5 @@
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/logo/aerial_hell_logo_vertical_text.png?raw=true" width="1000">
+
 # Welcome
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/aerial_hell_dimension_overview.png?raw=true" width="500">
@@ -25,3 +27,11 @@ Here is a map of the available pages:
 ## Dungeons Overview
 
 [Click here to see the Dungeons Overview page !](https://github.com/nicochart/AerialHell/wiki/Dungeons)
+
+## Structures Overview
+
+[Click here to see the Structures Overview page !](https://github.com/nicochart/AerialHell/wiki/Structures)
+
+## Biomes
+
+[Click here to see the Biomes page !](https://github.com/nicochart/AerialHell/wiki/Biomes)
