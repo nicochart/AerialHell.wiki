@@ -18,12 +18,85 @@ This page lists the entities that are added by the mod.
 
 ## Evil Cow
 
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/cortinarius_cow.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/evil_cow.png?raw=true" width="500">
 
 ## Verdigris Zombie
 
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/cortinarius_cow.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/verdigris_zombie.png?raw=true" width="500">
+
 ## Shroomboom
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shroomboom.png?raw=true" width="500">
+
+## Shadow Spider
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shadow_spider.png?raw=true" width="500">
+
+## Shadow Troll
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shadow_troll.png?raw=true" width="500">
+
+## Crystal Slime
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/crystal_slime.png?raw=true" width="500">
+
+## Crystal Caterpillar
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/crystal_caterpillar.png?raw=true" width="500">
+
+## Forest Caterpillar
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/forest_caterpillar.png?raw=true" width="500">
+
+## Fire Spirit
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/fire_spirit.png?raw=true" width="500">
+
+## Ice Spirit
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/ice_spirit.png?raw=true" width="500">
+
+## Electro Spirit
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/electro_spirit.png?raw=true" width="500">
+
+# Dungeons Exclusive Mobs
+
+## Hell Spider
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/hell_spider.png?raw=true" width="500">
+
+## Mud Soldier
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/mud_soldier.png?raw=true" width="500">
+
+## Mud Golem
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/mud_golem.png?raw=true" width="500">
+
+## Crystal Golem
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/crystal_golem.png?raw=true" width="500">
+
+## Torn Spirit
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/torn_spirit.png?raw=true" width="500">
+
+## Aerial Tree Mimic
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/aerial_tree_mimic.png?raw=true" width="500">
+
+## Golden Beech Mimic
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/golden_beech_mimic.png?raw=true" width="500">
+
+## Copper Pine Mimic
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/copper_pine_mimic.png?raw=true" width="500">
+
+## Sky Cactus Fiber Mimic
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/sky_cactus_fiber_mimic.png?raw=true" width="500">
 
 # Bosses
 
