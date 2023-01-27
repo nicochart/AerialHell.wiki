@@ -28,6 +28,10 @@ This page lists the entities that are added by the mod.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shroomboom.png?raw=true" width="500">
 
+## Flying Jellyfish
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/flying_jellyfish.png?raw=true" width="500">
+
 ## Shadow Spider
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shadow_spider.png?raw=true" width="500">
@@ -100,3 +104,15 @@ This page lists the entities that are added by the mod.
 
 # Bosses
 
+If you want to get more information about dungeons and bosses, please check out the [Dungeons](https://github.com/nicochart/AerialHell/wiki/Dungeons) page
+## Mud Cycle Mage
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/bosses/mud_cycle_mage_boss.png?raw=true" width="500">
+
+## Lunar Priest
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/bosses/lunar_priest_boss.png?raw=true" width="500">
+
+## Chained God
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/bosses/chained_god_boss.png?raw=true" width="500">
