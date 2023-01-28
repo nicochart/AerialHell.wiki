@@ -28,6 +28,10 @@ Here is a map of the available pages:
 
 [Click here to see the Dungeons Overview page !](https://github.com/nicochart/AerialHell/wiki/Dungeons)
 
+## Entities
+
+[Click here to see the Entities page !](https://github.com/nicochart/AerialHell/wiki/Entities)
+
 ## Structures Overview
 
 [Click here to see the Structures Overview page !](https://github.com/nicochart/AerialHell/wiki/Structures)
@@ -35,3 +39,7 @@ Here is a map of the available pages:
 ## Biomes
 
 [Click here to see the Biomes page !](https://github.com/nicochart/AerialHell/wiki/Biomes)
+
+## Features
+
+[Click here to see the Featues Overview page !](https://github.com/nicochart/AerialHell/wiki/Features)
