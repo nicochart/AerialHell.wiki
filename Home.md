@@ -42,4 +42,8 @@ Here is a map of the available pages:
 
 ## Features
 
-[Click here to see the Featues Overview page !](https://github.com/nicochart/AerialHell/wiki/Features)
+[Click here to see the Features Overview page !](https://github.com/nicochart/AerialHell/wiki/Features)
+
+## Recipe Types
+
+[Click here to see the Recipe Types page !](https://github.com/nicochart/AerialHell/wiki/Recipe-Types)
