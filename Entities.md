@@ -4,7 +4,7 @@ This page lists the entities that are added by the mod.
 
 ## Sandy Sheep
 
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/evil_cow.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/sandy_sheep.png?raw=true" width="500">
 
 ## Fat Phantom
 
