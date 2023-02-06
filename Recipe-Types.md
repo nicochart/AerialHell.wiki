@@ -43,7 +43,7 @@ _Crystal Shard, Crystal Block, Fluorine, Fluorine Block_
 
 You can craft a **Freezer** using 8 Stellar Stone and 1 Magmatic Gel.
 
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/freezer_recipe.png?raw=true" width="250">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/freezer.png?raw=true" width="250">
 
 The Freezer allows you to freeze some Aerial Hell foods, and craft some materials.
 
