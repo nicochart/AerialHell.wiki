@@ -1,0 +1,30 @@
+# Beneficial Effects
+
+This page is a list of the new potion effects available in the mod.
+
+## Head in the Clouds
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/effects/head_in_the_clouds_icon.png?raw=true" width="100">
+
+This effect is very useful for exploration. You can relatively easily get it from the start of your adventure.
+
+It allows you to hover in the air (in the same way as when you have slow falling). Your speed is increased while in the air.
+Convenient to fly from island to island!
+
+Additionally, this effect allows you to walk on solid ether clouds !
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/solid_ether_walking.png?raw=true" width="400">
+
+Normally, unless you have Magmatic Gel boots or the "Solid Ether Walker" enchantment, you fall through clouds:
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/solid_ether_passing_through.png?raw=true" width="400">
+
+## Shadow Immunity
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/effects/shadow_immunity_icon.png?raw=true" width="100">
+
+This effect allows you to immunize yourself against various negative effects of shadow biomes (attacks from entities, damage from brambles).
+
+## God
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/effects/god_icon.png?raw=true" width="100">
