@@ -6,6 +6,10 @@ This page lists the entities that are added by the mod.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/sandy_sheep.png?raw=true" width="500">
 
+## Gliding Turtle
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/gliding_turtle.png?raw=true" width="500">
+
 ## Fat Phantom
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/fat_phantom.png?raw=true" width="500">
@@ -36,9 +40,19 @@ This page lists the entities that are added by the mod.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shadow_spider.png?raw=true" width="500">
 
+## Shadow Automaton
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shadow_automaton.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shadow_automaton_visible.png?raw=true" width="500">
+
+When you have the night vision effect, you can see this mob bright white (right image)
+
 ## Shadow Troll
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shadow_troll.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shadow_troll_visible.png?raw=true" width="500">
+
+When you have the night vision effect, you can see this mob bright white (right image)
 
 ## Crystal Slime
 
@@ -102,6 +116,10 @@ This page lists the entities that are added by the mod.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/sky_cactus_fiber_mimic.png?raw=true" width="500">
 
+## Shadow Pine Barrel Mimic
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/shadow_pine_barrel_mimic.png?raw=true" width="500">
+
 # Bosses
 
 If you want to get more information about dungeons and bosses, please check out the [Dungeons](https://github.com/nicochart/AerialHell/wiki/Dungeons) page
@@ -112,6 +130,10 @@ If you want to get more information about dungeons and bosses, please check out 
 ## Lunar Priest
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/bosses/lunar_priest_boss.png?raw=true" width="500">
+
+## Lilith
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/bosses/lilith_boss.png?raw=true" width="500">
 
 ## Chained God
 
