@@ -19,6 +19,9 @@ This page lists the biomes available in the mod.
 ## Copper Pine Forest
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/biomes/copper_pine_forest.png?raw=true" width="500">
 
+## Copper Pine Highland Forest
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/biomes/copper_pine_highland_forest.png?raw=true" width="500">
+
 # Shroomy Biomes
 
 ## Cortinarius Violaceus Forest
