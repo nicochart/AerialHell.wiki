@@ -14,6 +14,22 @@ They hurt !
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/brambles.png?raw=true" width="500">
 
+## Climbing Vine
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/climbing_vine.png?raw=true" width="500">
+
+## Stellar Sugar Cane
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/stellar_sugar_cane.png?raw=true" width="500">
+
+## Blossoming Vine
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/blossoming_vine.png?raw=true" width="500">
+
+## Glowing stick fruit Vine
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/glowing_stick_fruit_vines.png?raw=true" width="500">
+
 ## Shadow Brambles
 
 They hurt even more..
@@ -32,6 +48,34 @@ Exclusive to Shadow [biomes](https://github.com/nicochart/AerialHell/wiki/Biomes
 Exclusive to Giant Cortinarius Violaceus [biome](https://github.com/nicochart/AerialHell/wiki/Biomes).
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/purplish_stellar_grass.png?raw=true" width="500">
+
+## Blue Meanie
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/blue_meanie.png?raw=true" width="500">
+
+## Clovers
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/clovers.png?raw=true" width="500">
+
+## Stellar Roots
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/stellar_roots.png?raw=true" width="500">
+
+## Lazuli Roots
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/lazuli_roots.png?raw=true" width="500">
+
+## Dead Roots
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/dead_roots.png?raw=true" width="500">
+
+## Glowing Roots
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/glowing_roots.png?raw=true" width="500">
+
+## Glowing Boletus
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/glowing_boletus.png?raw=true" width="500">
 
 ## Sky Cactus
 
