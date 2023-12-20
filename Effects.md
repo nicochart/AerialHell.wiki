@@ -19,12 +19,36 @@ Normally, unless you have Magmatic Gel boots or the "Solid Ether Walker" enchant
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/solid_ether_passing_through.png?raw=true" width="400">
 
+## Vulnerability
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/effects/vulnerability_icon.png?raw=true" width="100">
+
+Each level of this effect doubles the damage taken. If the source of damage is Lilith boss, each level triples the damage taken.
+
+It also prevents you from having the regeneration effect (and disables any regeneration effect).
+
 ## Shadow Immunity
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/effects/shadow_immunity_icon.png?raw=true" width="100">
 
-This effect allows you to immunize yourself against various negative effects of shadow biomes (attacks from entities, damage from brambles).
+This effect allows you to immunize yourself against various negative effects of shadow biomes (attacks from entities, damage from brambles). It also immunize to some "Vulnerability" effect sources.
 
 ## God
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/effects/god_icon.png?raw=true" width="100">
+
+This effects grants Fire Resistance and Regeneration (stackable with the vanilla Regeneration effect)
+
+## Traitor
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/effects/traitor_icon.png?raw=true" width="100">
+
+You get this effect by hitting a misleaded entity.
+
+Misleading entities is a Aerial Hell mechanic :
+* you can "mislead" lunar entities to make them think you are "friendly" by wearing a full lunar armor.
+* you can mislead shadow entities by wearing a full shadow armor
+
+A misleaded entity won't attack you.
+
+The Traitor effect makes entity misleading impossible. Any misleadable entity will attack you.
