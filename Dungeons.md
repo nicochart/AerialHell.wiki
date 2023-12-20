@@ -106,3 +106,32 @@ You can notice that when it becomes immune to projectiles, his texture changes (
 The Golden Nether Core is located in the center of the boss room, in the ground.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/structures/dungeons/golden_nether_prison_dungeon_core.png?raw=true" width="500">
+
+## Shadow Catacombs
+
+### Dungeon look
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/structures/dungeons/shadow_catacombs_exterior.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/structures/dungeons/shadow_catacombs_interior.png?raw=true" width="500">
+
+### Lilith Boss
+
+Lilith will be waiting you in the lowest room of the catacombs. When you arrive, the room will look like this:
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/bosses/in_action/lilith_passive.png?raw=true" width="500">
+
+Don't be fooled by her angelic appearance. When you get closer, she will reveal her true face...
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/bosses/in_action/lilith_transforming.png?raw=true" width="500">
+
+...transforming herself and the entire room..
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/bosses/lilith_boss.png?raw=true" width="500">
+
+She is now ready to kill you. She rushes towards you to hit you, and occasionally throws Shadow Projectiles inflicting the [Vulnerability effect](https://github.com/nicochart/AerialHell/wiki/Effects).
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/bosses/in_action/lilith_shadow_projectile.png?raw=true" width="500">
+
+* Summoning Ability : when she is low-health, she begins to summon Shadow flying skulls regularly. The Flying skulls will hit you, dealing Vulnerability and Slowness effects.
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/bosses/in_action/lilith_summoning_skulls.png?raw=true" width="500">
