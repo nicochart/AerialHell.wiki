@@ -18,6 +18,10 @@ This page lists the entities that are added by the mod.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/cortinarius_cow.png?raw=true" width="500">
 
+## Kodama
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/kodama.png?raw=true" width="500">
+
 # Agressive
 
 ## Evil Cow
