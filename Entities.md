@@ -10,6 +10,14 @@ This page lists the entities that are added by the mod.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/gliding_turtle.png?raw=true" width="500">
 
+## Stellar Boar
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/stellar_boar.png?raw=true" width="500">
+
+## Stellar Chicken
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/stellar_chicken.png?raw=true" width="500">
+
 ## Fat Phantom
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/fat_phantom.png?raw=true" width="500">
@@ -39,6 +47,14 @@ This page lists the entities that are added by the mod.
 ## Flying Jellyfish
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/flying_jellyfish.png?raw=true" width="500">
+
+## Slime Pirate
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/slime_pirate.png?raw=true" width="500">
+
+## Ghost Slime Pirate
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/entities/ghost_slime_pirate.png?raw=true" width="500">
 
 ## Shadow Spider
 
