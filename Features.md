@@ -57,6 +57,10 @@ Exclusive to Giant Cortinarius Violaceus [biome](https://github.com/nicochart/Ae
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/clovers.png?raw=true" width="500">
 
+## Stellar Podzol
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/stellar_podzol.png?raw=true" width="500">
+
 ## Stellar Roots
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/stellar_roots.png?raw=true" width="500">
@@ -77,6 +81,14 @@ Exclusive to Giant Cortinarius Violaceus [biome](https://github.com/nicochart/Ae
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/glowing_boletus.png?raw=true" width="500">
 
+## Glowing Grass
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/glowing_grass.png?raw=true" width="500">
+
+## Cortinarius Violaceus caps column
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/cortinarius_violaceus_caps_column.png?raw=true" width="500">
+
 ## Sky Cactus
 
 Generate a lot in the Slippery Sand Ocean [biome](https://github.com/nicochart/AerialHell/wiki/Biomes).
@@ -88,6 +100,14 @@ Generate a lot in the Slippery Sand Ocean [biome](https://github.com/nicochart/A
 Exclusive to Slippery Sand Ocean [biome](https://github.com/nicochart/AerialHell/wiki/Biomes).
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/stellar_dead_bush.png?raw=true" width="500">
+
+## Giant Root
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/giant_root.png?raw=true" width="500">
+
+## Giant Root Shroom
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/giant_root_shroom.png?raw=true" width="500">
 
 # Crystals
 
@@ -103,6 +123,12 @@ Exclusive to Crystal [biomes](https://github.com/nicochart/AerialHell/wiki/Biome
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/crystal_blob.png?raw=true" width="500">
 
+## Crystal Podzol
+
+Exclusive to Crystal [biomes](https://github.com/nicochart/AerialHell/wiki/Biomes).
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/stellar_crystal_podzol.png?raw=true" width="500">
+
 ## Crystalized Aerial Tree
 
 Exclusive to Crystal Forest [biome](https://github.com/nicochart/AerialHell/wiki/Biomes).
@@ -114,6 +140,19 @@ Exclusive to Crystal Forest [biome](https://github.com/nicochart/AerialHell/wiki
 Generates in naturally dark areas.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/stellar_stone_crystal_blob.png?raw=true" width="500">
+
+# Giant Trees
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/giant_aerial_tree.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/giant_copper_pine.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/giant_golden_beech.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/giant_shadow_pine.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/giant_purple_shadow_pine.png?raw=true" width="500">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/biomes/stellar_jungle.png?raw=true" width="500">
+
+## Petrified Giant Aerial Tree
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/features/petrified_giant_aerial_tree.png?raw=true" width="500">
 
 # Solid Ether Clouds
 
