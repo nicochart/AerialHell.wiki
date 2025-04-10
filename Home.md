@@ -51,3 +51,7 @@ Here is a map of the available pages:
 ## Recipe Types
 
 [Click here to see the Recipe Types page !](https://github.com/nicochart/AerialHell/wiki/Recipe-Types)
+
+## Configuration
+
+[Click here to see the Configuration page !](https://github.com/nicochart/AerialHell/wiki/Configuration)
