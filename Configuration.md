@@ -2,15 +2,30 @@
 
 The Config file (config/aerialhell/config.json) allows you to configurate your experience.
 
-At the moment, there is 3 parameters :
-- ShadowSpreadSpeedMultiplier
+At the moment, there is 5 parameters :
+- configVersion (is only used for config versioning system, creating backup in case of outdated config. Do not modify this)
+- shadowSpreadSpeedMultiplier
 - enableShadowBindReloadTexture
 - enableShadowBindTextureShift
+- doBossGriefing
+- overworldAbandonnedPortalSpacingOverride
 
 "Client Side" parameters have to be edited in your .minecraft folder.
 "Server Side" parameters can be edited client side if you are playing in single player. But if you play on a dedicated server, the server config value will be used.
 
-## ShadowSpreadSpeedMultiplier
+## configVersion 
+
+**Default value** : depends on the version of the mod you are playing
+
+**Side** : Client and Server
+
+This is not really a parameter. It is only used for config versioning system, creating backup in case of outdated config.
+
+When the mod is updated and new parameters are added in the config file, the required configVersion will update. If the mods detects an outdated configVersion in your (old) config file, a backup of your (old) config file will be created, and a new config file will be generated.
+
+Do not modify this
+
+## shadowSpreadSpeedMultiplier
 
 **Default value** : 1.0
 
@@ -46,3 +61,27 @@ Some blocks texture change ("shift") when you are Shadow Bind. For example, Stel
 Setting this to false will disable texture shift (no texture will change if you are shadow bind).
 
 Recommended for low configurations : false
+
+## doBossGriefing
+
+**Default value** : true
+
+**Side** : Server
+
+Determines whether the bosses should grief or not.
+
+Setting it to true allows bosses to grief; false prevents them to grief.
+
+Grief includes : Bosses making roof blocks fall, Chained God walking-destroy blocks, and Lilith transforming nearby blocks during her transformation.
+
+## overworldAbandonnedPortalSpacingOverride
+
+**Default value** : 60
+
+**Side** : Server
+
+This integer defines the Overworld Abandonned Portal structure spacing. This value should be between 9 and 4096.
+
+Lower value results in Overworld Abandonned Portal generating closer to each other, in greater quantity, making them more and more common.
+
+Conversely, larger values results in making them rarer and rarer.
