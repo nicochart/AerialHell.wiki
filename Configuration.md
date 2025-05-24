@@ -3,7 +3,7 @@
 The Config file (config/aerialhell/config.json) allows you to configurate your experience.
 
 At the moment, there is 5 parameters :
-- configVersion (is only used for config versioning system, creating backup in case of outdated config. Do not modify this)
+- configVersion (not really a parameter. Do not edit this)
 - shadowSpreadSpeedMultiplier
 - enableShadowBindReloadTexture
 - enableShadowBindTextureShift
@@ -19,7 +19,7 @@ At the moment, there is 5 parameters :
 
 **Side** : Client and Server
 
-This is not really a parameter. It is only used for config versioning system, creating backup in case of outdated config.
+This string is not really a parameter. It is only used for config versioning system, creating backup in case of outdated config.
 
 When the mod is updated and new parameters are added in the config file, the required configVersion will update. If the mods detects an outdated configVersion in your (old) config file, a backup of your (old) config file will be created, and a new config file will be generated.
 
@@ -32,7 +32,7 @@ Do not modify this
 **Side** : Server
 
 This defines the chances for a shadow block to spread to other blocks (like corruption).
-It's a speed multiplier, so 0.0 disables shadow spreading ; between 0.0 and 1.0 is slower than normal, 1.0 is normal, and more than 1.0 is faster than normal.
+It's a (float) speed multiplier, so 0.0 disables shadow spreading ; between 0.0 and 1.0 is slower than normal, 1.0 is normal, and more than 1.0 is faster than normal.
 
 The higher the value, the greater the chances of spreading. This value is physically limited by the world RandomTickSpeed
 Recommended for low configuration servers : 0.5 (very low configuration : 0.0)
@@ -73,6 +73,8 @@ Determines whether the bosses should grief or not.
 Setting it to true allows bosses to grief; false prevents them to grief.
 
 Grief includes : Bosses making roof blocks fall, Chained God walking-destroy blocks, and Lilith transforming nearby blocks during her transformation.
+
+Recommended for low configurations : false
 
 ## overworldAbandonnedPortalSpacingOverride
 
