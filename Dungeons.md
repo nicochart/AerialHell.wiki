@@ -1,5 +1,7 @@
 # Aerial Hell Dungeons
 
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/aerial_hell_bosses_by_nicochart_using_chatgpt.png?raw=true" width="700">
+
 This page is dedicated to the overview of the main dungeons of the dimension. (It does not cover the other structures).
 
 Dungeons are an important part of Aerial Hell's gameplay.
