@@ -2,7 +2,7 @@
 
 In the Aerial Hell dimension, you can also craft a furnace: the **Stellar Furnace**, using 8 Stellar Cobblestone.
 
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/stellar_furnace.png?raw=true" width="250">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/stellar_furnace.png?raw=true" width="400">
 
 To obtain furnace fuel, (currently) the only way is to heat logs to obtain charcoal.
 
@@ -31,7 +31,7 @@ You can craft a **Oscillation** using 8 Stellar Stone and 1 Fluorine.
 
 _You will need to smelt some Stellar Cobblestone in the Stellar Surnace_
 
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/oscillator.png?raw=true" width="250">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/oscillator.png?raw=true" width="400">
 
 The Oscillator allows you to oscillate some Aerial Hell materials, foods, etc.
 
