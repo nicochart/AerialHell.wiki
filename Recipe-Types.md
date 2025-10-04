@@ -8,7 +8,7 @@ To obtain furnace fuel, (currently) the only way is to heat logs to obtain charc
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/charcoal.png?raw=true" width="350">
 
-You can use the Stellar Furnace to smelt some materials, and to cook food...but be careful. For Aerial Hell ores, you will need a Vibrator.
+You can use the Stellar Furnace to smelt some materials, and to cook food...but be careful. For Aerial Hell ores, you will need a Oscillator.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/roasted_aerial_berry.png?raw=true" width="350">
 
@@ -16,26 +16,30 @@ You can use the Stellar Furnace to smelt some materials, and to cook food...but 
 
 In addition to the Stellar Furnace, the mod adds two new Recipe Types.
 
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/vibrator_freezer_furnace_off.png?raw=true" width="300">
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/vibrator_freezer_furnace_on.png?raw=true" width="300">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/oscillator_freezer_furnace_off.png?raw=true" width="300">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/oscillator_freezer_furnace_on.png?raw=true" width="300">
 
-_Vibrator, Freezer and Stellar Furnace (off/on)_
+_Oscillator, Freezer and Stellar Furnace (off/on)_
 
-## Vibration
+## Oscillation
 
-You can craft a **Vibrator** using 8 Stellar Stone and 1 Fluorine.
+## How to use Aerial Hell ores ?
+
+Oscillation, the way to harness the potential of raw ores! 
+
+You can craft a **Oscillation** using 8 Stellar Stone and 1 Fluorine.
 
 _You will need to smelt some Stellar Cobblestone in the Stellar Surnace_
 
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/vibrator.png?raw=true" width="250">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/oscillator.png?raw=true" width="250">
 
-The Vibrator allows you to vibrate some Aerial Hell materials, foods, etc.
+The Oscillator allows you to oscillate some Aerial Hell materials, foods, etc.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/vibrant_aerial_berry.png?raw=true" width="350">
 
-You can use these as Fuels in the Vibrator :
+You can use these as Fuels in the Oscillator:
 
-<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/fuels/vibration_fuels.png?raw=true" width="250">
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/fuels/oscillation_fuels.png?raw=true" width="250">
 
 _Crystal Shard, Crystal Block, Fluorine, Fluorine Block_
 
