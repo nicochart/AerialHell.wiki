@@ -23,8 +23,6 @@ _Oscillator, Freezer and Stellar Furnace (off/on)_
 
 ## Oscillation
 
-## How to use Aerial Hell ores ?
-
 Oscillation, the way to harness the potential of raw ores! 
 
 You can craft a **Oscillation** using 8 Stellar Stone and 1 Fluorine.
@@ -33,7 +31,7 @@ _You will need to smelt some Stellar Cobblestone in the Stellar Surnace_
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/oscillator.png?raw=true" width="400">
 
-The Oscillator allows you to oscillate some Aerial Hell materials, foods, etc.
+The Oscillator allows you to oscillate some Aerial Hell materials (especially ruby ​​which will be very useful starting your adventure), foods, etc.
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/vibrant_aerial_berry.png?raw=true" width="350">
 
