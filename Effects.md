@@ -11,11 +11,11 @@ This effect is very useful for exploration. You can relatively easily get it fro
 It allows you to hover in the air (in the same way as when you have slow falling). Your speed is increased while in the air.
 Convenient to fly from island to island!
 
-Additionally, this effect allows you to walk on solid ether clouds !
+Additionally, this effect allows you to walk on both solid ether clouds and ghost boat blocks !
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/solid_ether_walking.png?raw=true" width="400">
 
-Normally, unless you have Magmatic Gel boots or the "Solid Ether Walker" enchantment, you fall through clouds:
+Normally, unless you have Magmatic Gel boots or the ["Solid Ether Walker" enchantment](https://github.com/nicochart/AerialHell/wiki/Enchantments), you fall through clouds:
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/solid_ether_passing_through.png?raw=true" width="400">
 
