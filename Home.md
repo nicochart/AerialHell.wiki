@@ -36,6 +36,10 @@ Here is a map of the available pages:
 
 [Click here to see the Effects page !](https://github.com/nicochart/AerialHell/wiki/Effects)
 
+## Enchantments
+
+[Click here to see the Enchantments page !](https://github.com/nicochart/AerialHell/wiki/Enchantments)
+
 ## Structures Overview
 
 [Click here to see the Structures Overview page !](https://github.com/nicochart/AerialHell/wiki/Structures)
