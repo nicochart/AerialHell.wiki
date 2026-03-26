@@ -22,7 +22,7 @@ Normally, unless you have the "Solid Ether Walker" enchantment, or Head in the C
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/solid_ether_passing_through.png?raw=true" width="400">
 
-## Solid Ether Walker
+## Vulnerability Aspect
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/enchantments/vulnerability_aspect.png?raw=true" width="600">
 
