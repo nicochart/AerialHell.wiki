@@ -21,3 +21,17 @@ It allows you to walk on solid ether clouds and on ghost boat blocks without nee
 Normally, unless you have the "Solid Ether Walker" enchantment, or Head in the Clouds effect, or Magmatic Gel boots, you fall through clouds and ghost boat blocks :
 
 <img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/blocks/solid_ether_passing_through.png?raw=true" width="400">
+
+## Solid Ether Walker
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/enchantments/vulnerability_aspect.png?raw=true" width="600">
+
+- Treasure
+- Can only be applied on swords and axes.
+
+This enchantment is a treasure enchantment, which means you can't obtain it using an enchanting table. It can only be found in Shadow Catacombs boss room loot chests.
+
+If you hit a Light enemy with Vulnerability Aspect, it will deal him 
+[Vulnerability Effect](https://github.com/nicochart/AerialHell/wiki/Effects)
+
+Light Entities are : Lunatic Priest, Cortinarius Cow, Crystal Caterpillar, Crystal Golem, Crystal Slime, Crystal Spider and Golden Beech Mimic.
