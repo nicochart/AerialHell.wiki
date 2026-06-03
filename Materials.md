@@ -11,7 +11,7 @@ Arsonist > Volucite > Lunar Crystal, Netherrite > Obsidian > Diamond > Ruby > Ir
 In the Aerial Hell, you can find new ores that generate naturally in the Stellar Stone.
 
 The ore materials are :
-* Fluorine : equivalent of vanilla coal, allows materials to vibrate in the vibrator.
+* Fluorine : equivalent of vanilla coal, used as fuel in the Oscillator.
 * Magmatic Gel : a fragile material, which gives a slowness effect to your enemies.
 * Azurite : a slightly fragile but very powerful material. Its mining level is low, but it is efficient.
 * Stellar Iron & Stellar Gold : just allows you to get iron and gold in Aerial Hell
