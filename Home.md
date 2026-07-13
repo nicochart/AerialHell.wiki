@@ -8,9 +8,16 @@
 
 Aerial Hell is a mod that adds a new dimension, called "Aerial Hell", in which you can explore, survive and conquer dungeons, alone or with your friends!
 
+The wiki is under constant construction and is frequently updated.
+You can visit the existing pages, and if something is missing or if you need help, ask on [my Discord server](https://discord.gg/JQK24qaKpS) !
 
-The wiki is still under construction.
-In the meantime, you can still visit the existing pages, and if necessary ask for help on [my Discord server](https://discord.gg/dthhGtn) !
+## In-Game Guide Book
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/guide_book_summary.png?raw=true" width="500">
+
+Note that Aerial Hell has a in-game Guide book. However, for more screenshots (instead of drawing-style illustrations) and more technical information, please refer to the wiki.
+
+For more information, checkout the [Getting Started](https://github.com/nicochart/AerialHell/wiki/Getting-Started) section.
 
 # Wiki Pages
 
