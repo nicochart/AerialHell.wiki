@@ -9,6 +9,18 @@ First, to get in the Aerial Hell Dimension, you will have to explore the Overwor
 
 This is an abandonned Aerial Hell Portal. Next, you will have to repair the portal with the blocks at your disposal, and light it with the Stellar Lighter in the chest.
 
+## In-Game Guide Book
+
+Aerial Hell has a Guide book, which you should have found in the abandoned portal's chest. It is here to help you in your journey in Aerial Hell, and acts as a in-game wiki.
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/guide_book_summary.png?raw=true" width="500">
+
+However, for more screenshots (instead of drawing-style illustrations) and more technical information, please refer to the wiki.
+
+In case you didn't find (or lost) your Guide book, you can craft it :
+
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/recipes/guide_book.png?raw=true" width="200">
+
 ## How to survive
 
 There are three things needed to survive: stuff, food, and shelter.
