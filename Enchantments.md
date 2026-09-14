@@ -31,7 +31,9 @@ Normally, unless you have the "Solid Ether Walker" enchantment, or Head in the C
 
 This enchantment is a treasure enchantment, which means you can't obtain it using an enchanting table. It can only be found in Shadow Catacombs boss room loot chests.
 
-If you hit a non-shadow creature (including a player without [Shadow Immunity or Shadow Bind effect](https://github.com/nicochart/AerialHell/wiki/Effects)) with Vulnerability Aspect, it will deal him 
+If you hit a Light creature or a Non-Shadow player with Vulnerability Aspect, it will deal him 
 [Vulnerability Effect](https://github.com/nicochart/AerialHell/wiki/Effects)
+
+(A Non-Shadow player is a player without [Shadow Immunity](https://github.com/nicochart/AerialHell/wiki/Effects) nor [Shadow Bind](https://github.com/nicochart/AerialHell/wiki/Effects) effect)
 
 Light Entities are : Lunatic Priest, Cortinarius Cow, Crystal Caterpillar, Crystal Golem, Crystal Slime, Crystal Spider and Golden Beech Mimic.
