@@ -2,12 +2,17 @@
 
 The Config file (config/aerialhell/config.json) allows you to configurate your experience.
 
-At the moment, there is 5 parameters :
-- configVersion (not really a parameter. Do not edit this)
+<img src="https://github.com/nicochart/AerialHell/blob/main/wiki_images/config/config.png?raw=true" width="700">
+
+- configVersion is not really a parameter. Do not edit this.
+
+At the moment, there is 6 parameters :
+
 - shadowSpreadSpeedMultiplier
 - enableShadowBindReloadTexture
 - enableShadowBindTextureShift
 - doBossGriefing
+- useCustomMainMenuBackground
 - overworldAbandonnedPortalSpacingOverride
 
 "Client Side" parameters have to be edited in your .minecraft folder.
@@ -75,6 +80,18 @@ Setting it to true allows bosses to grief; false prevents them to grief.
 Grief includes : Bosses making roof blocks fall, Chained God walking-destroy blocks, and Lilith transforming nearby blocks during her transformation.
 
 Recommended for low configurations : false
+
+## useCustomMainMenuBackground
+
+**Default value** : true
+
+**Side** : Client
+
+Determines whether the Aerial Hell custom main menu background panorama is used.
+
+True displays the custom mod panorama.
+
+False disables the custom panorama and falls back to the default background or let other mods decide.
 
 ## overworldAbandonnedPortalSpacingOverride
 
